@@ -1,9 +1,33 @@
-<html>
-    <head>
-        <title>WebXr Experiments</title>
-    </head>
+<!DOCTYPE html>
 
-    <body>
-        <center><h1>WbXR Experiments</h1></center>    
-    </body>
+<html lang="en">
+	<head>
+		<title>WebXr Experiments</title>
+
+		<script type="importmap">
+			{
+			  "imports": {
+				"three": "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.js",
+				"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.184.0/examples/jsm/"
+			  }
+			}
+		</script>
+		<script type="module">
+			import {App} from './app.js';
+
+			document.addEventListener("DOMContentLoaded", function () {
+				const app = new App();
+				window.app = app;
+			});
+		</script>
+
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+	</head>
+
+	<body>
+		<div style="text-align: center;"><h1>WebXR Experiments</h1></div>
+	</body>
 </html>
